@@ -1,0 +1,6 @@
+Meeting notes
+
+Plain text keeps its line breaks.
+This is the second line.
+
+Markup such as **this** stays exactly as typed.
